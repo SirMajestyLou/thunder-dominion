@@ -1,5 +1,7 @@
 # Thunder Dominion
 
+<img src="icon-512.png" width="160" alt="Thunder Dominion icon: an antlered storm titan over a city at sunset">
+
 A 3D giant-monster brawler in a single HTML file. 18 original monsters, 4 destructible arenas, and three modes: Quick Battle, Survival and Campaign. It runs in desktop browsers and in iPhone Safari (landscape).
 
 ## Play
@@ -9,6 +11,8 @@ Open `index.html` in a browser. It needs an internet connection once, to load Th
 **Keyboard and mouse:** WASD move, mouse aim, left click light attack, right click heavy attack, Q ranged, E close-range move, R special, F ultimate, Shift dodge, Space unique movement, Ctrl or C guard, Esc pause.
 
 **Touch:** left thumb moves, right thumb aims, on-screen buttons attack.
+
+**On an iPhone:** open the game in Safari, tap Share, then Add to Home Screen. It gets its own icon and opens full screen.
 
 ## Build
 
